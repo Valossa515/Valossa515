@@ -1,4 +1,4 @@
-🌐 [Português](README.md) · **English**
+🌐 [Português](https://github.com/Valossa515) · **English**
 
 # 👋 Hi, I'm Felipe Martins!
 

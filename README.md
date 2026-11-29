@@ -1,4 +1,4 @@
-🌐 **Português** · [English](README.en.md)
+🌐 **Português** · [English](https://github.com/Valossa515/Valossa515/blob/main/README.en.md)
 
 # 👋 Olá, eu sou o Felipe Martins!
 
