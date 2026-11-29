@@ -1,3 +1,5 @@
+🌐 **Português** · [English](README.en.md)
+
 # 👋 Olá, eu sou o Felipe Martins!
 
 Bem-vindo(a) ao meu perfil! Sou um desenvolvedor apaixonado por tecnologia, automação e por criar soluções eficientes e com foco no cliente. Atuo principalmente com back-end Java/Spring Boot, mantenho projetos open source e gosto de explorar arquitetura, observabilidade e ferramentas para times de engenharia.
